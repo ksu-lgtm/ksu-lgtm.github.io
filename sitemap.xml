@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset>
+    <url>
+        <loc>http://localhost/</loc>
+    </url>
+    <url>
+        <loc>http://localhost/menu.php</loc>
+        <lastmod>01.01.2026</lastmod>
+    </url>
+    <url>
+        <loc>http://localhost/about.php</loc>
+    </url>
+    <url>
+        <loc>http://localhost/contacts.php</loc>
+    </url>
+</urlset>

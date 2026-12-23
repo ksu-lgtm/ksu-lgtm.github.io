@@ -1,0 +1,86 @@
+/* Без mobile-first, фиксированные размеры */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    width: 1200px;
+    margin: 0 auto;
+    background-color: #f5f0e8;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    background-color: #3d2817;
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 5px;
+    font-size: 12px;
+}
+
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 1200px;
+    height: 600px;
+}
+
+.banner h1 {
+    position: absolute;
+    top: 50%;
+    left: 50px;
+    color: #fff;
+    font-size: 48px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.content {
+    padding: 20px 0;
+}
+
+.block {
+    width: 380px;
+    float: left;
+    margin: 10px;
+    background: #fff;
+    padding: 10px;
+}
+
+.block img {
+    width: 380px;
+}
+
+.block h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.menu-item {
+    background: #fff;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.footer {
+    clear: both;
+    text-align: center;
+    padding: 20px;
+    background-color: #3d2817;
+    color: #fff;
+}
